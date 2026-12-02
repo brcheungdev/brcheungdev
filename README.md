@@ -107,7 +107,7 @@
 <br>
 
 <p align="center">
-<img src="assets/last-commit.svg?v=20261201-102036" width="360" alt="Last Commit (JST)">
+<img src="assets/last-commit.svg?v=20261202-103053" width="360" alt="Last Commit (JST)">
 </p>
 <br><br>
 
